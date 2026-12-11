@@ -1,0 +1,12 @@
+ATÉ TE ENCONTRAR — EDIÇÃO 11 · Luz entre as árvores
+
+Publicação recomendada: extraia o ZIP e publique todo o conteúdo (incluindo assets/) na mesma pasta do jogo no GitHub Pages. Abra pelo Safari, não pelo visualizador de anexos. Após publicar, acrescente ?v=11 à URL para evitar a versão anterior em cache. O HTML independente é uma alternativa para substituir apenas index.html. Guarde uma cópia da edição 10.
+
+Arena: botão separado no menu. Duelo local no mesmo aparelho, ou conexão experimental WebRTC: Paulo cria convite, Tata cola o convite e envia a resposta, Paulo cola a resposta e conecta. O código inclui dados de conexão (podem revelar IP); compartilhe apenas com a pessoa com quem pretende jogar. STUN público é usado para a tentativa de conexão direta. Não há servidor TURN, login, matchmaking ou sincronização da campanha; algumas redes 4G/5G não permitem conexão direta. Modo local funciona sem rede. Não há garantia de funcionamento do PvP pela internet.
+
+Campanha: 21 enigmas, 49 fontes de suprimentos, sete guardiões, sete regiões, epílogo, dicas, fabricação e salvamento compatíveis. Ataque ao ponto fraco causa mais dano na rodada de golpe carregado, mas menos nas demais. A equipe pode seguir a Tata pelo mapa. A música e o áudio ambiente podem precisar de um toque no iOS.
+
+Limitações: arte procedural melhorada e poses de sprite separadas em atlas interno, não animação inteiramente desenhada à mão. Áudio original sintetizado, não gravações naturais. Sem teste no iPhone físico, sem teste no GitHub real e sem partida humana completa. PvP online experimental, não validado entre redes externas. Não foi reproduzida a tela branca original.
+
+
+11.1: correção da ordem dos scripts. Substitua o index.html e todos os arquivos desta edição. Abra com ?v=111. O HTML independente é uma alternativa de arquivo único.
